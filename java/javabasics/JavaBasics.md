@@ -19,6 +19,7 @@ A structured collection of **Core Java Basics interview questions and answers**,
 
 1. [What is the difference between JDK, JRE, and JVM?](#what-is-the-difference-between-jdk-jre-and-jvm)
 2. [Can a Java Application Run Without Installing a JRE?](#can-a-java-application-run-without-installing-a-jre)
+3. [What is the difference between a compiler and an interpreter?](#what-is-the-difference-between-a-compiler-and-an-interpreter?)
 
 # 4. Access Modifiers
 
@@ -203,6 +204,19 @@ With modern Java, an application can be executed using:
 ### 🎯 Interview Answer
 
 > A Java application cannot execute without a compatible Java runtime. Historically this runtime was provided by the JRE; with modern Java, a JDK or custom runtime image can provide the required runtime components.
+
+[⬆ Back to Questions](#-questions)
+
+---
+
+### What is the difference between a compiler and an interpreter?
+
+In Java, the compiler and interpreter perform different responsibilities.
+The Java compiler, called javac, converts Java source code (.java) into bytecode (.class).
+The interpreter executes bytecode instructions where interpreter comes in JVM.
+The JIT (Just-In-Time) compiler identifies frequently executed native code and compiles it into native machine code.
+This improves application performance because the JVM can execute optimized native code instead of repeatedly interpreting the same bytecode.
+Therefore, Java uses both interpretation and JIT compilation during execution.
 
 [⬆ Back to Questions](#-questions)
 
