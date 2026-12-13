@@ -17,11 +17,8 @@ A structured collection of **Core Java Basics interview questions and answers**,
 
 # 3. JDK, JRE & JVM
 
-1. [What is JDK?](#what-is-jdk)
-2. [What is JRE?](#what-is-jre)
-3. [What is JVM?](#what-is-jvm)
-4. [What is the difference between JDK, JRE, and JVM?](#what-is-the-difference-between-jdk-jre-and-jvm)
-5. [Can a Java Application Run Without Installing a JRE?](#can-a-java-application-run-without-installing-a-jre)
+1. [What is the difference between JDK, JRE, and JVM?](#what-is-the-difference-between-jdk-jre-and-jvm)
+2. [Can a Java Application Run Without Installing a JRE?](#can-a-java-application-run-without-installing-a-jre)
 
 # 4. Access Modifiers
 
@@ -159,96 +156,13 @@ This is commonly described as:
 
 ---
 
-### What is JDK?
-
-**JDK** stands for **Java Development Kit**.
-It is used for **developing Java applications** and provides development tools along with the runtime components required to run Java applications.
-
-### Common JDK tools include:
-
-* Java compiler – `javac`
-* Java launcher – `java`
-* Debugging tools
-* Monitoring tools
-* Other development utilities
-* Runtime components
-
-### Example
-
-```bash
-javac Test.java
-```
-
-The `javac` compiler converts the Java source code into bytecode.
-
-```text
-Test.java
-   ↓
- javac
-   ↓
-Test.class
-```
-
-[⬆ Back to Questions](#-questions)
-
----
-
-### What is JRE?
-
-**JRE** stands for **Java Runtime Environment**.
-Historically, the JRE provided the components required to **run Java applications**, including:
-
-* JVM
-* Java class libraries
-* Supporting runtime files
-
-### Important
-
-Modern Java distributions are generally centered around the **JDK**. Oracle no longer distributes a standalone JRE in the same way it historically did.
-
-[⬆ Back to Questions](#-questions)
-
----
-
-### What is JVM?
-
-**JVM** stands for **Java Virtual Machine**.
-The JVM is responsible for **executing Java bytecode**.
-
-### Execution Flow
-
-```text
-Java Code
-   ↓
-Compiler
-   ↓
-Bytecode
-   ↓
-JVM
-   ↓
-OS-specific execution
-```
-
-### Major JVM responsibilities
-
-* Loading classes
-* Verifying bytecode
-* Executing bytecode
-* Memory management
-* Garbage collection
-* Runtime optimization
-
-[⬆ Back to Questions](#-questions)
-
----
-
 ### What is the difference between JDK, JRE, and JVM?
 
-| Component | Full Form                | Purpose                                                        |
-| --------- | ------------------------ | -------------------------------------------------------------- |
-| **JDK**   | Java Development Kit     | Used to develop Java applications                              |
-| **JRE**   | Java Runtime Environment | Historically provided the environment to run Java applications |
-| **JVM**   | Java Virtual Machine     | Executes Java bytecode                                         |
+JDK stands for Java Development Kit. It is used for developing, compiling, debugging and running Java applications. It includes development tools such as the Java compiler (javac), Javadoc and other utilities, along with the runtime components.
+
+JRE stands for Java Runtime Environment. Traditionally, it provides the environment required to run Java applications. It includes the JVM and standard Java libraries.
+
+JVM stands for Java Virtual Machine. It is responsible for executing Java bytecode. It loads, verifies and executes bytecode using interpretation and JIT compilation.
 
 ### Relationship
 
